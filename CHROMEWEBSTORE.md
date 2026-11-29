@@ -1,7 +1,7 @@
 # Chrome Web Store Listing — Chameleon
 
 **Last Updated:** 2026-11-29  
-**Version:** 1.0.0
+**Version:** 1.0.1
 
 ## Store Listing
 
@@ -38,4 +38,5 @@ Chameleon lets you pick any color on a webpage or anywhere on your screen with a
 
 ## Version History
 
+- **v1.0.1 (2026-11-29):** Updated extension title, subtitle, and store metadata to `Chameleon — Color Picker`.
 - **v1.0.0 (2026-11-29):** Initial release with one-click on-page magnifying loupe, system-wide EyeDropper, universal perceptual color naming, OKLCH/LAB/CMYK/HSL/RGB/HEX formats, dynamic WCAG contrast checker, harmonies, tints/shades/tones, vision simulation, and CSS/JSON export.
