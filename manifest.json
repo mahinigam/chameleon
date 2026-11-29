@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "Chameleon — Sandy Clay Color Picker",
+  "version": "1.0.0",
+  "author": "Mahi Nigam",
+  "homepage_url": "https://github.com/mahinigam/chameleon",
+  "description": "One-click screen & page color picker with a sandy, claymorphic color studio. Get HEX, RGB, HSL, OKLCH, CMYK, LAB, harmonies, and WCAG contrast.",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    },
+    "default_title": "Chameleon — Click to Pick a Color"
+  },
+  "side_panel": {
+    "default_path": "sidepanel/sidepanel.html"
+  },
+  "background": {
+    "service_worker": "background/service-worker.js"
+  },
+  "permissions": [
+    "sidePanel",
+    "tabs",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "commands": {
+    "pick-color": {
+      "suggested_key": {
+        "default": "Alt+Shift+C",
+        "mac": "Alt+Shift+C"
+      },
+      "description": "Activate Chameleon color picker on current tab"
+    }
+  }
+}

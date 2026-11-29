@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chameleon — Color Studio</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <div class="sand-grain" aria-hidden="true"></div>
+  <div class="dune-glow" aria-hidden="true"></div>
+
+  <main class="studio">
+    <!-- Header & One-Click Picker Actions -->
+    <header class="clay-card header-card">
+      <div class="brand-row">
+        <div class="brand-badge">
+          <img src="../icons/icon-48.png" alt="Chameleon" class="brand-icon">
+          <div>
+            <h1 class="brand-title">Chameleon</h1>
+            <p class="brand-sub">Sandy Clay Color Studio</p>
+          </div>
+        </div>
+        <span class="shortcut-pill" title="Keyboard shortcut">⌥⇧C</span>
+      </div>
+
+      <div class="action-row">
+        <button id="btn-pick-page" class="clay-btn clay-btn-primary" type="button">
+          <span class="btn-dot"></span>
+          <span>Pick on Page</span>
+        </button>
+        <button id="btn-pick-screen" class="clay-btn clay-btn-secondary" type="button" title="Pick any pixel anywhere on your entire screen">
+          <span>Screen Eyedropper</span>
+        </button>
+      </div>
+
+      <div id="notice-banner" class="notice-banner hidden" role="status"></div>
+    </header>
+
+    <!-- Hero Picked Color Card -->
+    <section id="hero-card" class="clay-card hero-card">
+      <div class="hero-top">
+        <div id="hero-orb" class="hero-orb" title="Click to copy HEX">
+          <span id="hero-orb-hex" class="hero-orb-hex">#D97757</span>
+        </div>
+        <div class="hero-meta">
+          <div class="hero-name-row">
+            <h2 id="color-name" class="color-name">Terracotta</h2>
+            <span id="color-space-pill" class="pill pill-soft" title="OKLCH Lightness &amp; Chroma">OKLCH</span>
+          </div>
+          <p id="color-hex-main" class="color-hex-main">#D97757</p>
+          <div class="pill-row">
+            <span id="pill-temp" class="pill">Warm</span>
+            <span id="pill-bright" class="pill">Dark</span>
+            <span id="pill-lum" class="pill">Lum 0.258</span>
+          </div>
+        </div>
+      </div>
+      <div class="hex-input-row">
+        <label for="hex-input" class="hex-input-label">Inspect HEX</label>
+        <input id="hex-input" class="clay-input" type="text" maxlength="7" placeholder="#D97757" spellcheck="false" autocomplete="off">
+        <button id="btn-copy-main" class="clay-btn clay-btn-mini" type="button">Copy HEX</button>
+      </div>
+    </section>
+
+    <!-- Color Formats -->
+    <section class="clay-card section-card">
+      <div class="section-header">
+        <h3 class="section-title">Color Values</h3>
+        <span class="section-hint">Click any row to copy</span>
+      </div>
+      <div id="formats-grid" class="formats-grid"></div>
+    </section>
+
+    <!-- WCAG Contrast -->
+    <section class="clay-card section-card">
+      <div class="section-header">
+        <h3 class="section-title">WCAG Contrast</h3>
+        <span class="section-hint">Dynamic FG vs BG</span>
+      </div>
+      <div class="custom-bg-row">
+        <label for="contrast-bg-picker" class="hex-input-label">Custom BG</label>
+        <input id="contrast-bg-picker" class="clay-color-input" type="color" value="#F4ECE1" title="Choose custom background color">
+        <input id="contrast-bg-hex" class="clay-input" type="text" maxlength="7" value="#F4ECE1" spellcheck="false" autocomplete="off">
+        <button id="btn-pick-bg" class="clay-btn clay-btn-mini" type="button" title="Pick background from screen">Pick</button>
+        <button id="btn-swap-contrast" class="clay-btn clay-btn-mini" type="button" title="Swap foreground and background">Swap</button>
+      </div>
+      <div id="contrast-grid" class="contrast-grid"></div>
+    </section>
+
+    <!-- Harmonies -->
+    <section class="clay-card section-card">
+      <div class="section-header">
+        <h3 class="section-title">Color Harmonies</h3>
+        <div class="export-actions">
+          <button id="btn-export-css" class="text-btn" type="button">Copy CSS</button>
+          <button id="btn-export-json" class="text-btn" type="button">Copy JSON</button>
+        </div>
+      </div>
+      <div id="harmonies-list" class="harmonies-list"></div>
+    </section>
+
+    <!-- Tints, Shades & Tones -->
+    <section class="clay-card section-card">
+      <div class="section-header">
+        <h3 class="section-title">Tints, Shades &amp; Tones</h3>
+        <span class="section-hint">Light / Dark / Muted</span>
+      </div>
+      <div class="scale-group">
+        <span class="scale-label">Tints</span>
+        <div id="tints-row" class="swatch-strip"></div>
+      </div>
+      <div class="scale-group">
+        <span class="scale-label">Shades</span>
+        <div id="shades-row" class="swatch-strip"></div>
+      </div>
+      <div class="scale-group">
+        <span class="scale-label">Tones</span>
+        <div id="tones-row" class="swatch-strip"></div>
+      </div>
+    </section>
+
+    <!-- Color Blindness Simulation -->
+    <section class="clay-card section-card">
+      <div class="section-header">
+        <h3 class="section-title">Vision Simulation</h3>
+        <span class="section-hint">Color blindness</span>
+      </div>
+      <div id="cvd-grid" class="cvd-grid"></div>
+    </section>
+
+    <!-- Recent History -->
+    <section class="clay-card section-card">
+      <div class="section-header">
+        <h3 class="section-title">Recent Picks</h3>
+        <button id="btn-clear-history" class="text-btn" type="button">Clear</button>
+      </div>
+      <div id="history-grid" class="history-grid"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="clay-toast" role="status" aria-live="polite">Copied!</div>
+
+  <script src="../utils/color.js"></script>
+  <script src="sidepanel.js"></script>
+</body>
+</html>
