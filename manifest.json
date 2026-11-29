@@ -1,10 +1,10 @@
 {
   "manifest_version": 3,
-  "name": "Chameleon — Sandy Clay Color Picker",
+  "name": "Chameleon — Color Picker",
   "version": "1.0.0",
   "author": "Mahi Nigam",
   "homepage_url": "https://github.com/mahinigam/chameleon",
-  "description": "One-click screen & page color picker with a sandy, claymorphic color studio. Get HEX, RGB, HSL, OKLCH, CMYK, LAB, harmonies, and WCAG contrast.",
+  "description": "One-click screen & page color picker. Inspect HEX, RGB, HSL, OKLCH, CMYK, LAB, harmonies, and WCAG contrast.",
   "icons": {
     "16": "icons/icon-16.png",
     "48": "icons/icon-48.png",

@@ -5,9 +5,9 @@
 
 ## Store Listing
 
-- **Title:** Chameleon — Sandy Clay Color Picker
+- **Title:** Chameleon — Color Picker
 - **Short Description (≤132 chars):**  
-  One-click screen & page color picker with a sandy, claymorphic studio for HEX, RGB, HSL, OKLCH, CMYK, harmonies, and WCAG contrast.
+  One-click screen & page color picker for HEX, RGB, HSL, OKLCH, CMYK, harmonies, and WCAG contrast.
 - **Category:** Developer Tools / Design
 - **Language:** English
 

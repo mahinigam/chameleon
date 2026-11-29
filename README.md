@@ -1,6 +1,6 @@
-# Chameleon — Sandy Clay Color Picker
+# Chameleon — Color Picker
 
-A Manifest V3 Chrome extension for one-click screen and webpage color picking, paired with a tactile **sandy, claymorphic color studio** in the Chrome Side Panel.
+A Manifest V3 Chrome extension for one-click screen and webpage color picking and full color inspection in the Chrome Side Panel.
 
 ## Features
 
