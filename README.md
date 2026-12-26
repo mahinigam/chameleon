@@ -1,5 +1,13 @@
 # Chameleon — Color Picker
 
+<p align="center">
+  <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/chameleon-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/chameleon-light.svg" />
+      <img alt="chameleon — adaptive editorial SVG plate" src="./assets/chameleon-light.svg" width="100%" />
+    </picture>
+</p>
+
 A Manifest V3 Chrome extension for one-click screen and webpage color picking and full color inspection in the Chrome Side Panel.
 
 ## Features

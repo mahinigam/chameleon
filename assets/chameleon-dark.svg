@@ -1,0 +1,231 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="Chameleon — 3D OKLCH Color Cylinder &amp; Prism Slice">
+  <defs>
+    <linearGradient id="bg-chameleon-dark" x1="0" y1="0" x2="0" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#0B1018"/>
+    </linearGradient>
+    <pattern id="dots-chameleon-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+    <linearGradient id="cylW-dark-0" x1="0" y1="236" x2="0" y2="428" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e46a58" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#943224" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#341713" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="cylW-dark-1" x1="0" y1="236" x2="0" y2="428" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e48d58" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#944e24" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#342013" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="cylW-dark-2" x1="0" y1="236" x2="0" y2="428" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e4b058" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#946a24" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#342813" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="cylW-dark-3" x1="0" y1="236" x2="0" y2="428" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e4d258" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#948624" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#343013" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="cylW-dark-4" x1="0" y1="236" x2="0" y2="428" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d2e458" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#869424" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#303413" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="cylW-dark-5" x1="0" y1="236" x2="0" y2="428" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b0e458" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#6a9424" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#283413" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="cylW-dark-6" x1="0" y1="236" x2="0" y2="428" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8de458" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#4e9424" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#203413" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="cylW-dark-7" x1="0" y1="236" x2="0" y2="428" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6ae458" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#329424" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#173413" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="cylW-dark-8" x1="0" y1="236" x2="0" y2="428" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58e46a" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#249432" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#133417" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="cylW-dark-9" x1="0" y1="236" x2="0" y2="428" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58e48d" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#24944e" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#133420" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="cylW-dark-10" x1="0" y1="236" x2="0" y2="428" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58e4b0" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#24946a" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#133428" stop-opacity="0.72"/>
+    </linearGradient>
+    <linearGradient id="cylW-dark-11" x1="0" y1="236" x2="0" y2="428" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58e4d2" stop-opacity="0.82"/>
+      <stop offset="55%" stop-color="#249486" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#133430" stop-opacity="0.72"/>
+    </linearGradient>
+    <radialGradient id="chromaDisc-dark" cx="560" cy="236" r="122.76" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.92"/>
+    </radialGradient>
+    <radialGradient id="chamBloom-dark" cx="560" cy="330" r="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .triad-pulse {
+        animation: triadBreath 4.2s ease-in-out infinite;
+        transform-origin: 560px 236px;
+      }
+      @keyframes triadBreath {
+        0%, 100% { opacity: 0.24; transform: scale(1); }
+        50%      { opacity: 0.55; transform: scale(1.4); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .triad-pulse { animation: none; opacity: 0.32; }
+      }
+    </style>
+  </defs>
+
+  <!-- Studio Canvas &amp; Drafting Dot Grid -->
+  <rect x="0" y="0" width="1200" height="620" rx="20" fill="url(#bg-chameleon-dark)"/>
+  <rect x="0" y="0" width="1200" height="620" rx="20" fill="url(#dots-chameleon-dark)" opacity="0.55"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="618.5" rx="19.25" fill="none" stroke="#94A3B8" stroke-opacity="0.16" stroke-width="1.5"/>
+
+  <!-- Soft Perceptual Halo -->
+  <circle cx="560" cy="330" r="280" fill="url(#chamBloom-dark)"/>
+
+  <!-- Subtle Bottom Drafting Ellipse Shadow -->
+  <ellipse cx="560" cy="440" rx="204" ry="76" fill="#000000" fill-opacity="0.36"/>
+
+  <!-- Lightness Axis Spine (L*) -->
+  <line x1="560" y1="138" x2="560" y2="474" stroke="#475569" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="560" y="128" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="0.1em" fill="#8B949E">L = 1.0</text>
+  <text x="560" y="490" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="0.1em" fill="#8B949E">L = 0.0</text>
+
+  <!-- Cylinder Outer Wall Flutes -->
+  <g>
+    <path d="M746,236 L739.7,254.1 L739.7,446.1 L746,428 Z" fill="url(#cylW-dark-0)" stroke="#161B22" stroke-opacity="0.22" stroke-width="0.6"/>
+    <path d="M739.7,254.1 L721.1,271 L721.1,463 L739.7,446.1 Z" fill="url(#cylW-dark-1)" stroke="#161B22" stroke-opacity="0.22" stroke-width="0.6"/>
+    <path d="M721.1,271 L691.5,285.5 L691.5,477.5 L721.1,463 Z" fill="url(#cylW-dark-2)" stroke="#161B22" stroke-opacity="0.22" stroke-width="0.6"/>
+    <path d="M691.5,285.5 L653,296.6 L653,488.6 L691.5,477.5 Z" fill="url(#cylW-dark-3)" stroke="#161B22" stroke-opacity="0.22" stroke-width="0.6"/>
+    <path d="M653,296.6 L608.1,303.6 L608.1,495.6 L653,488.6 Z" fill="url(#cylW-dark-4)" stroke="#161B22" stroke-opacity="0.22" stroke-width="0.6"/>
+    <path d="M608.1,303.6 L560,306 L560,498 L608.1,495.6 Z" fill="url(#cylW-dark-5)" stroke="#161B22" stroke-opacity="0.22" stroke-width="0.6"/>
+    <path d="M560,306 L511.9,303.6 L511.9,495.6 L560,498 Z" fill="url(#cylW-dark-6)" stroke="#161B22" stroke-opacity="0.22" stroke-width="0.6"/>
+    <path d="M511.9,303.6 L467,296.6 L467,488.6 L511.9,495.6 Z" fill="url(#cylW-dark-7)" stroke="#161B22" stroke-opacity="0.22" stroke-width="0.6"/>
+    <path d="M467,296.6 L428.5,285.5 L428.5,477.5 L467,488.6 Z" fill="url(#cylW-dark-8)" stroke="#161B22" stroke-opacity="0.22" stroke-width="0.6"/>
+    <path d="M428.5,285.5 L398.9,271 L398.9,463 L428.5,477.5 Z" fill="url(#cylW-dark-9)" stroke="#161B22" stroke-opacity="0.22" stroke-width="0.6"/>
+    <path d="M398.9,271 L380.3,254.1 L380.3,446.1 L398.9,463 Z" fill="url(#cylW-dark-10)" stroke="#161B22" stroke-opacity="0.22" stroke-width="0.6"/>
+    <path d="M380.3,254.1 L374,236 L374,428 L380.3,446.1 Z" fill="url(#cylW-dark-11)" stroke="#161B22" stroke-opacity="0.22" stroke-width="0.6"/>
+    <path d="M374,284 A186,70 0 0 0 746,284" fill="none" stroke="#161B22" stroke-opacity="0.24" stroke-width="0.85" stroke-dasharray="3 4"/>
+    <path d="M374,332 A186,70 0 0 0 746,332" fill="none" stroke="#161B22" stroke-opacity="0.24" stroke-width="0.85" stroke-dasharray="3 4"/>
+    <path d="M374,380 A186,70 0 0 0 746,380" fill="none" stroke="#161B22" stroke-opacity="0.24" stroke-width="0.85" stroke-dasharray="3 4"/>
+  </g>
+
+  <!-- Bottom Cylinder Rim -->
+  <path d="M374,428 A186,70 0 0 0 746,428" fill="none" stroke="#F1F5F9" stroke-opacity="0.36" stroke-width="1.2"/>
+
+  <!-- Top Cap Inner Chroma Disc &amp; Segmented Hue Ring -->
+  <ellipse cx="560" cy="236" rx="122.76" ry="46.2" fill="url(#chromaDisc-dark)"/>
+  <ellipse cx="560" cy="236" rx="63.24" ry="23.8" fill="none" stroke="#475569" stroke-opacity="0.34" stroke-width="0.8" stroke-dasharray="2 4"/>
+  <g>
+    <path d="M746,236 L739.7,254.1 L678.6,248 L682.8,236 Z" fill="#e46a58" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M739.7,254.1 L721.1,271 L666.3,259.1 L678.6,248 Z" fill="#e48d58" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M721.1,271 L691.5,285.5 L646.8,268.7 L666.3,259.1 Z" fill="#e4b058" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M691.5,285.5 L653,296.6 L621.4,276 L646.8,268.7 Z" fill="#e4d258" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M653,296.6 L608.1,303.6 L591.8,280.6 L621.4,276 Z" fill="#d2e458" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M608.1,303.6 L560,306 L560,282.2 L591.8,280.6 Z" fill="#b0e458" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M560,306 L511.9,303.6 L528.2,280.6 L560,282.2 Z" fill="#8de458" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M511.9,303.6 L467,296.6 L498.6,276 L528.2,280.6 Z" fill="#6ae458" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M467,296.6 L428.5,285.5 L473.2,268.7 L498.6,276 Z" fill="#58e46a" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M428.5,285.5 L398.9,271 L453.7,259.1 L473.2,268.7 Z" fill="#58e48d" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M398.9,271 L380.3,254.1 L441.4,248 L453.7,259.1 Z" fill="#58e4b0" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M380.3,254.1 L374,236 L437.2,236 L441.4,248 Z" fill="#58e4d2" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M374,236 L380.3,217.9 L441.4,224 L437.2,236 Z" fill="#58d2e4" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M380.3,217.9 L398.9,201 L453.7,212.9 L441.4,224 Z" fill="#58b0e4" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M398.9,201 L428.5,186.5 L473.2,203.3 L453.7,212.9 Z" fill="#588de4" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M428.5,186.5 L467,175.4 L498.6,196 L473.2,203.3 Z" fill="#586ae4" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M467,175.4 L511.9,168.4 L528.2,191.4 L498.6,196 Z" fill="#6a58e4" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M511.9,168.4 L560,166 L560,189.8 L528.2,191.4 Z" fill="#8d58e4" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M560,166 L608.1,168.4 L591.8,191.4 L560,189.8 Z" fill="#b058e4" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M608.1,168.4 L653,175.4 L621.4,196 L591.8,191.4 Z" fill="#d258e4" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M653,175.4 L691.5,186.5 L646.8,203.3 L621.4,196 Z" fill="#e458d2" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M691.5,186.5 L721.1,201 L666.3,212.9 L646.8,203.3 Z" fill="#e458b0" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M721.1,201 L739.7,217.9 L678.6,224 L666.3,212.9 Z" fill="#e4588d" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+    <path d="M739.7,217.9 L746,236 L682.8,236 L678.6,224 Z" fill="#e4586a" stroke="#161B22" stroke-width="1.05" stroke-opacity="0.68"/>
+  </g>
+
+  <!-- Crisp Top Rim Outline -->
+  <ellipse cx="560" cy="236" rx="186" ry="70" fill="none" stroke="#F1F5F9" stroke-opacity="0.28" stroke-width="1.2"/>
+
+  <!-- Harmonic Triad Triangle Chords -->
+  <g>
+    <line x1="560" y1="236" x2="458.2" y2="215.6" stroke="#F1F5F9" stroke-opacity="0.28" stroke-width="0.9" stroke-dasharray="3 3"/>
+    <line x1="560" y1="236" x2="657.8" y2="213" stroke="#F1F5F9" stroke-opacity="0.28" stroke-width="0.9" stroke-dasharray="3 3"/>
+    <line x1="560" y1="236" x2="564" y2="279.4" stroke="#F1F5F9" stroke-opacity="0.28" stroke-width="0.9" stroke-dasharray="3 3"/>
+    <polygon points="458.2,215.6 657.8,213 564,279.4" fill="#60A5FA" fill-opacity="0.1" stroke="#F1F5F9" stroke-opacity="0.78" stroke-width="1.6" stroke-linejoin="round"/>
+    <circle class="triad-pulse" cx="560" cy="236" r="9" fill="#A78BFA"/>
+    <circle cx="560" cy="236" r="3.4" fill="#F1F5F9" stroke="#161B22" stroke-width="1.4"/>
+    <circle cx="458.2" cy="215.6" r="8" fill="#60A5FA" fill-opacity="0.22"/>
+    <circle cx="458.2" cy="215.6" r="4.2" fill="#60A5FA" stroke="#161B22" stroke-width="1.7"/>
+    <circle cx="657.8" cy="213" r="8" fill="#FB7185" fill-opacity="0.22"/>
+    <circle cx="657.8" cy="213" r="4.2" fill="#FB7185" stroke="#161B22" stroke-width="1.7"/>
+    <circle cx="564" cy="279.4" r="8" fill="#F7CE5B" fill-opacity="0.22"/>
+    <circle cx="564" cy="279.4" r="4.2" fill="#F7CE5B" stroke="#161B22" stroke-width="1.7"/>
+  </g>
+
+  <!-- Callouts &amp; Minimal WCAG AAA 9.4:1 Badge -->
+  <g>
+    <polyline points="458.2,215.6 334,158 272,158" fill="none" stroke="#60A5FA" stroke-width="1.05" stroke-opacity="0.72"/>
+    <text x="264" y="154" text-anchor="end" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.08em" fill="#60A5FA">HARMONIC TRIAD</text>
+    <text x="264" y="169" text-anchor="end" class="mono" font-size="9.5" fill="#8B949E">ΔH = 120° · equal L*</text>
+
+    <polyline points="746,366 812,390 854,390" fill="none" stroke="#CBD5E1" stroke-width="1" stroke-opacity="0.58"/>
+    <text x="862" y="386" class="mono" font-size="10.5" font-weight="700" letter-spacing="0.08em" fill="#F1F5F9">CHROMA SOLID</text>
+    <text x="862" y="401" class="mono" font-size="9.5" fill="#8B949E">24 hues · L* 0.0 → 1.0</text>
+  </g>
+
+  <!-- WCAG AAA 9.4:1 Minimal Contrast Card Callout -->
+  <g transform="translate(862, 206)">
+    <line x1="-124" y1="30" x2="0" y2="30" stroke="#34D399" stroke-width="1.1" stroke-opacity="0.72"/>
+    <circle cx="-124" cy="30" r="3.5" fill="#34D399"/>
+    <rect x="0" y="0" width="212" height="62" rx="10" fill="#161B22" fill-opacity="0.88" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.2"/>
+    <rect x="14" y="14" width="34" height="34" rx="6" fill="#0B1018"/>
+    <text x="31" y="36" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#F1F5F9">Aa</text>
+    <text x="60" y="27" class="mono" font-size="11" font-weight="700" letter-spacing="0.06em" fill="#34D399">WCAG AAA 9.4:1</text>
+    <text x="60" y="44" class="mono" font-size="9.5" fill="#8B949E">perceptual contrast lock</text>
+  </g>
+
+  <!-- Top Editorial Plate Header -->
+  <g transform="translate(36, 38)">
+    <text x="0" y="0" class="mono" font-size="10" font-weight="600" letter-spacing="0.16em" fill="#8B949E">FIG. 14 — DEEP OBSERVATORY</text>
+    <text x="0" y="24" class="sans" font-size="20" font-weight="700" letter-spacing="-0.02em" fill="#F1F5F9">OKLCH Color Cylinder &amp; Harmonic Triad</text>
+    <text x="0" y="42" class="mono" font-size="11" fill="#CBD5E1">perceptual lightness–chroma–hue solid · accessible palette triangulation</text>
+  </g>
+
+  <!-- Top-Right Telemetry Spec -->
+  <g transform="translate(1164, 42)" text-anchor="end">
+    <text x="0" y="0" class="mono" font-size="10" font-weight="600" letter-spacing="0.12em" fill="#8B949E">COLORSPACE &apos;OKLCH &apos;PERCEPTUAL</text>
+    <text x="0" y="18" class="mono" font-size="11" fill="#CBD5E1">C = <tspan fill="#A78BFA" font-weight="700">0.24</tspan>  ·  triad = <tspan fill="#60A5FA" font-weight="700">120°</tspan>  ·  contrast = <tspan fill="#34D399" font-weight="700">9.4:1</tspan></text>
+  </g>
+
+  <!-- Bottom Margin Legend -->
+  <g transform="translate(36, 592)" class="mono" font-size="10" fill="#CBD5E1">
+    <circle cx="5" cy="-3.5" r="4" fill="#60A5FA"/>
+    <text x="15" y="0">Anchor Hue</text>
+    <circle cx="110" cy="-3.5" r="4" fill="#FB7185"/>
+    <text x="120" y="0">+120° Triad</text>
+    <circle cx="212" cy="-3.5" r="4" fill="#F7CE5B"/>
+    <text x="222" y="0">+240° Triad</text>
+    <circle cx="316" cy="-3.5" r="4" fill="#34D399"/>
+    <text x="326" y="0">AAA Contrast Verified</text>
+  </g>
+
+  <!-- Bottom-Right Watermark -->
+  <text x="1164" y="592" text-anchor="end" class="mono" font-size="10" letter-spacing="0.06em" fill="#8B949E">github.com/mahinigam/chameleon</text>
+</svg>
